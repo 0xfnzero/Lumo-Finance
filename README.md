@@ -20,6 +20,12 @@
 
 ## Desktop downloads
 
+[**Lumo Finance · v2.5.28-beta.1 · Mac Apple Silicon · 239 MB**](https://github.com/0xfnzero/Lumo-Finance/releases/download/v2.5.28-beta.1/Lumo-Finance-v2.5.28-beta.1-mac-arm64.zip)
+
+Preview build, ad-hoc signed and not notarized by Apple. macOS may block installation.
+
+SHA-256 · `2fe8f5e048dfbba0a2833972dd2f8579bedab20c95d4475fc7f1cebc480c47ea`
+
 Check the [download section](https://finance.lumoai.work/en#download) for available builds and platform support. Only use the named installer assets in an official release. GitHub’s automatic ZIP and TAR archives contain documentation only.
 
 Open the app and authorize it in the system browser at [Lumo Account](https://auth.lumoai.work/account?ui_locales=en) with a verified email. Set up your provider in the desktop app for AI features. Your provider may charge for usage. Never share API keys in public issues.
@@ -33,6 +39,10 @@ Open the app and authorize it in the system browser at [Lumo Account](https://au
 - **AI 复核** — 让 AI 根据差异报告列出待查事项，如在途转账和银行费用，财务人员再核实凭证。
 
 ## 下载与登录
+
+[**Lumo Finance · v2.5.28-beta.1 · Mac Apple Silicon · 239 MB**](https://github.com/0xfnzero/Lumo-Finance/releases/download/v2.5.28-beta.1/Lumo-Finance-v2.5.28-beta.1-mac-arm64.zip)
+
+下载后解压并拖入「应用程序」。测试包采用临时签名，未经 Apple 公证，macOS 可能阻止打开。
 
 请在[桌面下载区](https://finance.lumoai.work/zh#download)查看可用版本与系统要求。安装时请选择发布页中明确标注平台的安装包。GitHub 自动生成的 ZIP 和 TAR 归档只包含说明文档。
 
